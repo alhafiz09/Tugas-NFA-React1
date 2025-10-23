@@ -19,7 +19,7 @@ function Team() {
               style={{ width: "150px", height: "150px", objectFit: "cover" }}
             />
             <div className="card-body text-center">
-              <h5 className="card-title">Ahmad Rafi</h5>
+              <h5 className="card-title">M subhan alhafiz</h5>
               <p className="card-text text-muted">Frontend Developer</p>
             </div>
           </div>
@@ -35,7 +35,7 @@ function Team() {
               style={{ width: "150px", height: "150px", objectFit: "cover" }}
             />
             <div className="card-body text-center">
-              <h5 className="card-title">Nadia Putri</h5>
+              <h5 className="card-title">Siti Nurul Ihsani</h5>
               <p className="card-text text-muted">UI/UX Designer</p>
             </div>
           </div>
@@ -51,7 +51,7 @@ function Team() {
               style={{ width: "150px", height: "150px", objectFit: "cover" }}
             />
             <div className="card-body text-center">
-              <h5 className="card-title">Budi Santoso</h5>
+              <h5 className="card-title">Ayame</h5>
               <p className="card-text text-muted">Backend Developer</p>
             </div>
           </div>

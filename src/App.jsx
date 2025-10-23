@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import Team from "./pages/Team";
+import Books from "./pages/Books";
 import Contact from "./pages/Contact";
 
 function App() {
@@ -40,6 +41,11 @@ function App() {
                 </Link>
               </li>
               <li className="nav-item">
+                <Link to="/books" className="nav-link px-2 text-body-secondary">
+                  Books
+                </Link>
+              </li>
+              <li className="nav-item">
                 <Link to="/contact" className="nav-link px-2 text-body-secondary">
                   Contact
                 </Link>
@@ -60,6 +66,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/team" element={<Team />} />
+            <Route path="/books" element={<Books />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
           {/* Footer */}
